@@ -38,10 +38,6 @@ msgstr "Pronamic"
 msgid "https://www.pronamic.eu/"
 msgstr "https://www.pronamic.nl/"
 
-#: psr-4/Integration.php:49 psr-4/Integration.php:50
-msgid "https://www.ideal.nl/en/"
-msgstr "https://www.ideal.nl/"
-
 #: psr-4/Integration.php:82
 msgid "Merchant ID"
 msgstr "Winkelier ID"
