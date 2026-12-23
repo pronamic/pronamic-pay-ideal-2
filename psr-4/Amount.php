@@ -49,7 +49,7 @@ final class Amount implements RemoteSerializable {
 	/**
 	 * From remote object.
 	 *
-	 * @param object $data Data.
+	 * @param mixed $data Data.
 	 * @return self
 	 * @throws \InvalidArgumentException Throws an invalid argument exception if the object does not meet expectations.
 	 */
