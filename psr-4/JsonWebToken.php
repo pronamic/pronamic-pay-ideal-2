@@ -67,8 +67,8 @@ final class JsonWebToken implements JsonSerializable, Stringable {
 	/**
 	 * Sign this token with the specified private key and algorithm.
 	 *
-	 * @param OpenSSLAsymmetricKey|resource $private_key Private key.
-	 * @param string                        $algorithm   Algorithm.
+	 * @param OpenSSLAsymmetricKey $private_key Private key.
+	 * @param string               $algorithm   Algorithm.
 	 * @return void
 	 */
 	public function sign( $private_key, $algorithm ) {

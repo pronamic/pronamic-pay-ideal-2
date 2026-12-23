@@ -72,7 +72,7 @@ final class Integration extends AbstractGatewayIntegration {
 	/**
 	 * Get settings fields.
 	 *
-	 * @return array<int, array<string, mixed>>>
+	 * @return array<int, array<string, mixed>>
 	 */
 	public function get_settings_fields() {
 		$fields = parent::get_settings_fields();
