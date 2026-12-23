@@ -24,7 +24,7 @@
 			"phpstan/extension-installer": true
 		},
 		"platform": {
-			"php": "8.2"
+			"php": "8.3"
 		},
 		"platform-check": false,
 		"sort-packages": true
@@ -38,13 +38,13 @@
 		}
 	},
 	"require": {
-		"php": ">=8.2",
+		"php": ">=8.3",
 		"automattic/jetpack-autoloader": "^2.0 || ^3.0 || ^4.0 || ^5.0 || ^6.0",
 		"firebase/php-jwt": "^7.2",
 		"pronamic/pronamic-wp-updater": "^1.0",
 		"pronamic/wp-http": "^1.2",
 		"pronamic/wp-http-extended-ssl-support": "^1.0",
-		"wp-pay/core": "^4.34"
+		"wp-pay/core": "^4.37"
 	},
 	"require-dev": {
 		"automattic/wordbless": "^0.6.1",
